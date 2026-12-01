@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+# Header keamanan (hanya berlaku di Netlify). connect-src 'none' memastikan
+# skrip di halaman tidak dapat mengirim data lewat fetch/XHR/WebSocket.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; media-src 'self' blob:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
+    Referrer-Policy = "no-referrer"
+    X-Content-Type-Options = "nosniff"
+    Permissions-Policy = "microphone=(self), camera=(), geolocation=()"

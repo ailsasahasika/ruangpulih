@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#F4EFE4">
+  <title>Ruang Pulih — Prototype Kelompok 1 Pancasila MAL A</title>
+  <meta name="description" content="Prototype platform pendampingan sebaya: ruang aman untuk bercerita, menemukan dukungan, dan memahami pilihan bantuan.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+  <button class="skip-link" type="button" id="skipLink">Lewati ke konten utama</button>
+
+  <div class="group-bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><strong>PROTOTYPE · KELOMPOK 1 · PANCASILA · MAL A</strong></div>
+  <div class="proto-bar">Prototype simulasi · Bukan layanan psikologi profesional atau kanal pengaduan resmi · <a href="#/bantuan">Butuh bantuan segera?</a></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#/" aria-label="Ruang Pulih, ke Beranda">
+        <img src="assets/icons/favicon.svg" alt="" width="34" height="34">
+        <span>RUANG PULIH</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#/" data-nav="beranda">Beranda</a>
+        <a href="#/cerita" data-nav="cerita">Ruang Cerita</a>
+        <a href="#/pendamping" data-nav="pendamping">Pendamping</a>
+        <a href="#/bantuan" data-nav="bantuan">Pusat Bantuan</a>
+        <a href="#/eksplorasi" data-nav="eksplorasi">Eksplorasi</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta" href="#/dukungan">Mulai Bercerita</a>
+        <button class="btn btn-exit btn-sm" type="button" data-quick-exit title="Langsung pindah ke halaman netral"><span data-icon="log-out"></span><span>Keluar Cepat</span></button>
+        <button class="icon-btn menu-toggle" type="button" id="menuToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="drawer"><span data-icon="menu"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <dialog class="drawer" id="drawer" aria-label="Menu navigasi">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <strong>Menu</strong>
+        <button class="icon-btn" type="button" id="menuClose" aria-label="Tutup menu"><span data-icon="x"></span></button>
+      </div>
+      <nav aria-label="Navigasi seluler">
+        <a href="#/" data-nav="beranda"><span data-icon="house"></span>Beranda</a>
+        <a href="#/cerita" data-nav="cerita"><span data-icon="pen-line"></span>Ruang Cerita</a>
+        <a href="#/pendamping" data-nav="pendamping"><span data-icon="users"></span>Pendamping</a>
+        <a href="#/bantuan" data-nav="bantuan"><span data-icon="life-buoy"></span>Pusat Bantuan</a>
+        <a href="#/eksplorasi" data-nav="eksplorasi"><span data-icon="compass"></span>Eksplorasi</a>
+        <a href="#/dashboard" data-nav="dashboard"><span data-icon="layout-dashboard"></span>Dashboard</a>
+        <a href="#/privasi" data-nav="privasi"><span data-icon="lock"></span>Privasi &amp; FAQ</a>
+      </nav>
+      <div class="drawer-actions">
+        <a class="btn btn-primary btn-block" href="#/dukungan">Mulai Bercerita</a>
+        <button class="btn btn-exit btn-block" type="button" data-quick-exit><span data-icon="log-out"></span><span>Keluar Cepat</span></button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main" tabindex="-1"></main>
+
+  <noscript>
+    <div class="noscript"><h1>Ruang Pulih membutuhkan JavaScript</h1><p>Aktifkan JavaScript untuk memakai prototype ini. Jika keselamatanmu terancam, segera hubungi 112 (darurat) atau 110 (polisi), dan cari orang tepercaya di dekatmu.</p></div>
+  </noscript>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="#/"><img src="assets/icons/favicon.svg" alt="" width="34" height="34"><span>RUANG PULIH</span></a>
+        <p>Platform pendampingan sebaya untuk membantu mahasiswa merasa didengar, menemukan dukungan, dan mengenali pilihan bantuan.</p>
+        <p class="footer-tag" lang="en">You deserve to be heard. You don't have to go through it alone.</p>
+      </div>
+      <nav aria-label="Navigasi footer">
+        <h2>Navigasi</h2>
+        <a href="#/">Beranda</a><a href="#/cerita">Ruang Cerita</a><a href="#/pendamping">Pendamping</a><a href="#/eksplorasi">Eksplorasi</a><a href="#/dashboard">Dashboard</a>
+      </nav>
+      <nav aria-label="Bantuan dan kebijakan">
+        <h2>Bantuan &amp; Kebijakan</h2>
+        <a href="#/bantuan">Pusat Bantuan</a><a href="#/privasi">Privacy Policy</a><a href="#/privasi/faq">FAQ</a><a href="#/privasi/disclaimer">Disclaimer</a><a href="#/privasi/masukan">Beri Masukan</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>RUANG PULIH adalah pendampingan sebaya, bukan pengganti psikolog dan bukan kanal pengaduan resmi kampus. Prototype ini tidak berafiliasi resmi dengan Universitas Diponegoro.</p>
+      <p class="footer-group">Prototype Kelompok 1 · Mata Kuliah Pancasila · MAL A</p>
+      <p class="credit">Foto: Gradikaa Aggi, Julio Lopez, Vitaly Gariev (Unsplash). Foto hanya ilustrasi; orang di dalamnya tidak terkait dengan layanan ini.</p>
+      <p>© <span id="year">2026</span> Ruang Pulih. Prototype simulasi.</p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle"></dialog>
+  <div class="toast-region" id="toasts" role="status" aria-live="polite"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/story.js"></script>
+  <script src="js/mentors.js"></script>
+  <script src="js/booking.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
